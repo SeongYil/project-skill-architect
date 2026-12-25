@@ -1,0 +1,22 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local environment & dev-mode locks
+.env
+.env.*
+.skill-dev.json
+
+# Temporary & staging artifacts
+*.tmp
+*.bak
+*.log
+temp/
+__pycache__/
+*.pyc
