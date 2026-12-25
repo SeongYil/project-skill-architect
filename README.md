@@ -9,7 +9,7 @@
 ### 1. 글로벌 설치 (권장 — `npx skills`)
 
 ```bash
-npx skills add <YOUR_GITHUB_USERNAME>/project-skill-architect -g
+npx skills add SeongYil/project-skill-architect -g
 ```
 
 ### 2. 수동 설치
@@ -17,7 +17,7 @@ npx skills add <YOUR_GITHUB_USERNAME>/project-skill-architect -g
 저장소를 에이전트 공통 글로벌 스킬 폴더에 클론하면 Antigravity, Cursor, Codex, Gemini CLI 등에서 바로 인식됩니다.
 
 ```bash
-git clone https://github.com/<YOUR_GITHUB_USERNAME>/project-skill-architect.git ~/.agents/skills/project-skill-architect
+git clone https://github.com/SeongYil/project-skill-architect.git ~/.agents/skills/project-skill-architect
 ```
 
 ## 빠른 명령어 (Quick Commands)
