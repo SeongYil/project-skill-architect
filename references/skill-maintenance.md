@@ -75,3 +75,13 @@ When `project-skill-architect` releases a new version, upgrade existing downstre
 3. **Compute Minimal Delta:** Read only the `CHANGELOG.md` entries newer than `template_version`.
 4. **Safe Merge:** Apply only new structural/policy blocks (e.g., new QA gates, Quick Commands, layout rules) using minimal diffs. NEVER overwrite project-specific stack details, CLI verify commands, `lessons-learned.md`, or `dev-todo.md`.
 5. **Bump & Audit:** Update `metadata.template_version` to the latest template version and run the 4-point Verification Audit before reporting completion.
+
+## 8. Internal Git Version Control
+
+Manage skill evolution internally with Git (keeping the repository clean, reversible, and shareable):
+
+1. **Repo Hygiene Files:** For standalone skills, include `.gitignore` (excluding `.env`, `.skill-dev.json`, OS/editor temp files, `temp/`, `__pycache__/`) and `.gitattributes` (enforcing LF line endings for `.md`, `.json`, `.yml`, `.yaml`, `.py`, `.sh`).
+2. **SemVer, Tags & Changelog:** Keep `SKILL.md` `metadata.version` synchronized with Git release tags (`vX.Y.Z`, or `skill-vX.Y` for embedded Tier 3 engine skills) and record notable changes in `CHANGELOG.md` so downstream skills can run `Sync Template`.
+3. **Diff Review Before Release:** Inspect `git status` and `git diff` (and pass the Verification Audit / invariant tests) before committing or tagging.
+4. **No Auto-Commit / No Auto-Push:** Never run `git commit`, `git tag`, or `git push` autonomously unless explicitly requested. Always present copy-pasteable commands for user approval.
+5. **Safe History:** Prefer additive commits or `git revert` over `git push --force` or history rewrites on shared remotes.

@@ -3,7 +3,7 @@ name: project-skill-architect
 description: Scaffold and maintain repository-scoped engineering skills (Tier 1-3 layouts, Hard Stop Gates, CLI test contracts, and lessons-learned archives) for active software codebases. Use ONLY when setting up or refactoring a dedicated skill for a software, game, web, or CLI repository with runnable build/test commands. Do NOT use for saving brainstorming ideas as skills, general-purpose personal skills, or non-codebase task automation.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 # Project Skill Architect
 
@@ -34,7 +34,7 @@ Load **ONLY** the reference file needed for the current task:
 | :--- | :--- | :--- |
 | **Scaffolding a New Project Skill** | Tier 1 / 2 / 3 layouts, 2-stage boot, Quick Commands, activity blackbox, `SKILL.md` skeletons | `references/tier-templates.md` |
 | **Designing Gates & Test Contracts** | Domain Hard Stop Gates, test pre-approval, path-aware verify, live SDK SSOT, deterministic CLI QA | `references/gate-and-qa-patterns.md` |
-| **Evolving & Maintaining Skills** | `Sync Template` migration, `.skill-dev.json` edit lock & `dev_skills`, boot TODO queue, full-stack sync, failure archive, thread rotation | `references/skill-maintenance.md` |
+| **Evolving & Maintaining Skills** | Git versioning, `Sync Template`, `.skill-dev.json` lock & `dev_skills`, TODO queue, full-stack sync, failure archive, rotation | `references/skill-maintenance.md` |
 
 ## Steps
 
@@ -71,7 +71,7 @@ Every generated software project skill MUST be written in English and include th
    - **Full-Stack Sync & Zero Legacy Shims:** When contracts, schemas, or defaults change, grep and update all coupled prompts, scripts, UI copy, and tests together; delete retired shims/aliases immediately.
    - Clean up only temporary artifacts created by the current change.
 5. **Verification Contract:** Path-aware CLI commands (no auto-commit; provide a ready-to-run commit command), deterministic CLI validators before agent vision, live SSOT checks for fast-moving SDKs/APIs, and non-negotiable invariants.
-6. **Evolution & Portability Rules:** Relative paths only; stamp `metadata.template` & `metadata.template_version` in `SKILL.md` frontmatter for `Sync Template` upgrades; log recurring root causes in `references/lessons-learned.md` and preserve `Do NOT Regress` guardrails.
+6. **Evolution, Git Versioning & Portability:** Relative paths only; manage versions internally with Git (`metadata.version`, `vX.Y.Z` tags, `CHANGELOG.md`, LF `.gitattributes`, no auto-commit/push); stamp `metadata.template` & `metadata.template_version` for `Sync Template`; log root causes in `references/lessons-learned.md` and keep `Do NOT Regress` guardrails.
 
 ### Step 4: Verification Audit (Verify)
 

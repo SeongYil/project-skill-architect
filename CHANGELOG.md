@@ -2,6 +2,11 @@
 
 All notable template and contract changes to `project-skill-architect` are documented here so downstream project skills can safely migrate via `Sync Template` (`metadata.template_version`).
 
+## [1.1.0] - 2026-12-25
+
+### Added
+- **Internal Git Version Control:** Documented standard Git-based versioning across `SKILL.md`, `references/skill-maintenance.md` (§8), and `references/tier-templates.md`: `.gitignore`/`.gitattributes` (LF hygiene), `metadata.version` synced with `vX.Y.Z` tags and `CHANGELOG.md`, `git status`/`git diff` review pre-release, no auto-commit/push, and safe rollback rules.
+
 ## [1.0.0] - 2026-12-25
 
 ### Baseline Template Contract

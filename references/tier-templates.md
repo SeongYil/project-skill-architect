@@ -118,3 +118,4 @@ metadata:
 3. **Fix the Pipeline, Not the Output:** When a systemic defect occurs, fix `scripts/`, pass engine tests, and re-run the pipeline rather than hand-patching a single output.
 4. **Diagnostic Activity Blackbox:** Record sanitized relative-path events to `recent_activity.json` (`last_action`, `last_error`) and emit `failure_context.json` on failures (never print raw blackbox logs to stdout). Check these files first when diagnosing errors.
 5. **Automated Skill Invariant Test Gate:** Enforce `SKILL.md <= 10KB` (`< 500` lines), `name == folder`, `references/*.md <= 15KB`, and `0` personal paths via an automated test (`test_skill_invariants.py`) before cutting release tags.
+6. **Internal Git Versioning:** Track skill files in Git (`.gitignore` + `.gitattributes` LF rules), align `metadata.version` with release tags and `CHANGELOG.md`, and never auto-commit/push without user instruction.
