@@ -8,10 +8,9 @@ Desktop.ini
 *.swo
 *~
 
-# Local environment & dev-mode locks
+# Local environment
 .env
 .env.*
-.skill-dev.json
 
 # Temporary & staging artifacts
 *.tmp
